@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After the custom domain is connected, uncomment and update:
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://amirabdulsalam.xyz/sitemap.xml

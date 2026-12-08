@@ -1,25 +1,21 @@
 /**
- * Edit this file only.
- * Known links are written directly in the HTML so they work without JavaScript.
+
  * This file holds your email, the enquiry defaults, optional screenshots,
  * and one switch per animation.
  */
 window.SITE_CONFIG = {
-  // Not yet supplied. Leave "" and every email element stays hidden.
-  email: "",
+  email: "amir@amirabdulsalam.xyz",
 
   whatsapp: "2349046048471",
   whatsappGreeting: "Hello Amir — I'd like to talk about a website.",
 
-  // Optional project screenshots: path + description. Empty = nothing rendered.
+  // Optional project screenshots for later.
   projects: {
     ngo: { screenshot: "", alt: "" },
     tallman: { screenshot: "", alt: "" },
     devnotes: { screenshot: "", alt: "" },
   },
 
-  /* One switch per animation. false = that effect never initialises.
-     The matching CSS block is named in the comment. */
   motion: {
     blueprint: true, // .fx-blueprint  — faint ruled grid drifting behind the hero
     lines: true, // .fx-lines      — headline lines rise out of a mask
