@@ -321,6 +321,144 @@
               </details>
             </article>
 
+            <article class="project reveal" data-project="marina lane legal">
+              <div class="project__head">
+                <div>
+                  <h3 class="project__name">
+                    A website you update from a spreadsheet
+                  </h3>
+                  <p class="project__desc">
+                    A demonstration build for a fictional Lagos law firm (Marina
+                    Lane Legal)
+                  </p>
+                </div>
+                <span class="chip chip--done">Demo build</span>
+              </div>
+
+              <div class="tagset">
+                <p class="tagset__k">Build</p>
+                <ul class="tags">
+                  <li>Google Sheets</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Vercel</li>
+                </ul>
+              </div>
+
+              <div class="project__links">
+                <a
+                  href="https://marina-lane-legal-demo.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live site ↗</a
+                >
+              </div>
+
+              <details class="case" data-case>
+                <summary class="case__summary">
+                  <span class="case__label">Case study</span>
+                  <span class="case__title"
+                    >The spreadsheet is the admin panel</span
+                  >
+                  <span class="case__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="case__body">
+                  <ol class="rail" aria-label="Project lifecycle">
+                    <li class="rail__step">
+                      <span class="rail__dot" aria-hidden="true"></span>Research
+                    </li>
+                    <li class="rail__step">
+                      <span class="rail__dot" aria-hidden="true"></span>Design
+                    </li>
+                    <li class="rail__step">
+                      <span class="rail__dot" aria-hidden="true"></span>Build
+                    </li>
+                    <li class="rail__step">
+                      <span class="rail__dot" aria-hidden="true"></span>Test
+                    </li>
+                    <li class="rail__step">
+                      <span class="rail__dot" aria-hidden="true"></span>Deploy
+                    </li>
+                  </ol>
+
+                  <div class="case__block">
+                    <h4>The problem</h4>
+                    <p>
+                      Businesses like law firms post things that expire: seminar
+                      invitations, holiday hours, new staff. The usual options
+                      are phoning a developer for every change or learning an
+                      admin dashboard. Both end with stale notices.
+                    </p>
+                  </div>
+
+                  <div class="case__block">
+                    <h4>What I did</h4>
+                    <p>
+                      I built a one-page site in plain HTML, CSS and JavaScript,
+                      with no framework and no database. The Announcements
+                      section reads a Google Sheet the client owns. Each row has
+                      a date, a title, details and a "show until" date, so old
+                      notices remove themselves. Edit the sheet and the site
+                      updates, usually within seconds. You'll never see a
+                      dashboard.
+                    </p>
+                  </div>
+
+                  <div class="case__block">
+                    <h4>How</h4>
+                    <p>
+                      The page reads the sheet as JSON, with a timeout and a
+                      check that the expected columns exist. An empty sheet
+                      shows a friendly line, a mistyped date falls back to a
+                      30-day expiry, and if the sheet is unshared or deleted the
+                      site stays up and says the content is temporarily
+                      unavailable. Phone, tablet and desktop were composed as
+                      separate layouts rather than one stretched view.
+                    </p>
+                  </div>
+
+                  <div class="case__block">
+                    <h4>Boundaries</h4>
+                    <p>
+                      The sheet is public by design, so it holds public notices
+                      only. If a client later needs private data alongside, the
+                      connection can be upgraded so private columns stay
+                      private.
+                    </p>
+                  </div>
+
+                  <div class="case__block">
+                    <h4>What I left out</h4>
+                    <p>
+                      A blog, on purpose. A spreadsheet cell is a poor place to
+                      write an article, and a second moving part defeats the
+                      point of a build this simple. The upgrade path is a shared
+                      Google Docs folder rendered as posts, scoped as separate
+                      work.
+                    </p>
+                  </div>
+
+                  <div class="case__block">
+                    <h4>Where it stands</h4>
+                    <p>
+                      A demonstration build, tested end to end: edits in the
+                      sheet appear on the live site within seconds. Allow up to
+                      two minutes.
+                    </p>
+                  </div>
+
+                  <button
+                    class="btn btn--quiet case__close"
+                    type="button"
+                    data-case-close
+                  >
+                    Close case study
+                  </button>
+                </div>
+              </details>
+            </article>
+
             <article class="project reveal" data-project="devnotes">
               <div class="project__head">
                 <div>
